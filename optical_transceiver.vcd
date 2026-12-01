@@ -1,0 +1,214 @@
+$date
+	Tue Dec  1 03:21:10 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_OpticalTransceiverController $end
+$var wire 3 ! state [2:0] $end
+$var wire 32 " optical_data_out [31:0] $end
+$var wire 1 # link_up $end
+$var wire 1 $ heater_enable $end
+$var wire 1 % fault_flag $end
+$var wire 1 & cooler_enable $end
+$var wire 32 ' STATUS_REG [31:0] $end
+$var wire 32 ( ERROR_REG [31:0] $end
+$var reg 1 ) clk $end
+$var reg 1 * data_valid $end
+$var reg 1 + laser_enable $end
+$var reg 1 , laser_power_good $end
+$var reg 32 - optical_data_in [31:0] $end
+$var reg 1 . receiver_lock $end
+$var reg 1 / rst_n $end
+$var reg 8 0 temperature_c [7:0] $end
+$scope module DUT $end
+$var wire 1 ) clk $end
+$var wire 1 * data_valid $end
+$var wire 1 + laser_enable $end
+$var wire 1 , laser_power_good $end
+$var wire 32 1 optical_data_in [31:0] $end
+$var wire 1 . receiver_lock $end
+$var wire 1 / rst_n $end
+$var wire 8 2 temperature_c [7:0] $end
+$var parameter 3 3 DATA_TRANSFER $end
+$var parameter 3 4 FAULT $end
+$var parameter 3 5 IDLE $end
+$var parameter 3 6 LASER_STARTUP $end
+$var parameter 3 7 LINK_TRAINING $end
+$var reg 32 8 ERROR_REG [31:0] $end
+$var reg 32 9 STATUS_REG [31:0] $end
+$var reg 1 & cooler_enable $end
+$var reg 1 % fault_flag $end
+$var reg 1 $ heater_enable $end
+$var reg 1 : laser_fault $end
+$var reg 1 # link_up $end
+$var reg 32 ; optical_data_out [31:0] $end
+$var reg 1 < receiver_fault $end
+$var reg 3 = state [2:0] $end
+$var reg 1 > temperature_fault $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 7
+b1 6
+b0 5
+b100 4
+b11 3
+$end
+#0
+$dumpvars
+0>
+b0 =
+0<
+b0 ;
+0:
+b0 9
+b0 8
+b11001 2
+b0 1
+b11001 0
+0/
+0.
+b0 -
+0,
+0+
+0*
+0)
+b0 (
+b0 '
+0&
+0%
+0$
+0#
+b0 "
+b0 !
+$end
+#5000
+1)
+#10000
+0)
+#15000
+1)
+#20000
+0)
+1/
+#25000
+1)
+#30000
+b110 '
+b110 9
+0)
+1,
+1+
+#35000
+b1 !
+b1 =
+1)
+#40000
+0)
+#45000
+b10 !
+b10 =
+1)
+#50000
+b1110 '
+b1110 9
+0)
+1.
+#55000
+b11 !
+b11 =
+1)
+#60000
+0)
+#65000
+b1111 '
+b1111 9
+1#
+1)
+#70000
+0)
+b10101011110011010001001000110100 -
+b10101011110011010001001000110100 1
+1*
+#75000
+b10101011110011010001001000110100 "
+b10101011110011010001001000110100 ;
+1)
+#80000
+0)
+#85000
+1)
+#90000
+0)
+0*
+#95000
+1)
+#100000
+0)
+#105000
+1)
+#110000
+b100 (
+b100 8
+b1111 '
+b1111 9
+1&
+1>
+0)
+b1010000 0
+b1010000 2
+#115000
+1)
+#120000
+0)
+#125000
+1)
+#130000
+b101 (
+b101 8
+b1011 '
+b1011 9
+1:
+1>
+0)
+0,
+#135000
+b101 (
+b101 8
+b1011 '
+b1011 9
+1>
+1:
+b100 !
+b100 =
+1)
+#140000
+0)
+#145000
+b101 (
+b101 8
+b1010 '
+b1010 9
+1%
+0#
+1)
+#150000
+0)
+#155000
+1)
+#160000
+0)
+#165000
+1)
+#170000
+0)
+#175000
+1)
+#180000
+0)
